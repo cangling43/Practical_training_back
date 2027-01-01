@@ -6,7 +6,7 @@ export default {
         host: 'localhost',
         port: 3306,
         username: 'root',
-        password: 'root',
+        password: process.env.DB_PASSWORD ?? '',
         database: "houserent",
         query: {
             raw: true,
